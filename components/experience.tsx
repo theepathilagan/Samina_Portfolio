@@ -67,7 +67,15 @@ export function Experience() {
         "Documentation technique du code et des fonctionnalités pour faciliter la maintenabilité et le suivi des projets.",
         "Communication des risques et difficultés liés aux délais, performances et qualité auprès des équipes."
       ],
-      technologies: ["TypeScript, Java, Angular, Spring Boot, Visual Studio Code, IntelliJ PostgreSQL, Git "],
+      technologies: [
+        "TypeScript", 
+        "Java", 
+        "Angular", 
+        "Spring Boot", 
+        "Visual Studio Code",
+        "IntelliJ", 
+        "PostgreSQL", 
+        "Git "],
       highlight: false,
     },
     {
@@ -85,7 +93,14 @@ export function Experience() {
         "Intégration des contenus, personnalisation des pages et optimisation de l’affichage responsive.",
         "Participation à la mise en production et au déploiement du site web."
       ],
-      technologies: ["Gitlab, Node JS (Express JS), React,  J2EE (Spring Boot) , PHP, HTML5, CSS"],
+      technologies: [
+        "Gitlab", 
+        "Node JS (Express JS)", 
+        "React",  
+        "J2EE (Spring Boot)" , 
+        "PHP",
+        "HTML5",
+        "CSS"],
       highlight: false,
     },
   {
