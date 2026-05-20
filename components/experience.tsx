@@ -182,17 +182,23 @@ export function Experience() {
                 ))}
               </ul>
 
-              <div className="flex flex-wrap gap-2 ml-16">
-                {exp.technologies.map((tech, i) => (
-                  <Badge
-                    key={i}
-                    variant="secondary"
-                    className="bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
-                  >
-                    {tech}
-                  </Badge>
-                ))}
-              </div>
+            <div className="flex flex-wrap gap-2 ml-16 max-md:ml-0">
+              {exp.technologies.slice(0, 6).map((tech, i) => (
+                <Badge
+                  key={i}
+                  variant="secondary"
+                  className="text-xs bg-primary/10 text-primary hover:bg-primary/20 transition-colors whitespace-nowrap"
+                >
+                  {tech}
+                </Badge>
+              ))}
+
+              {exp.technologies.length > 6 && (
+                <span className="text-xs text-muted-foreground">
+                  +{exp.technologies.length - 6}
+                </span>
+              )}
+            </div>
             </Card>
           ))}
         </div>
